@@ -180,3 +180,8 @@ Arsitektur sudah modular dan siap dikembangkan:
 - Mudah menambah modul baru (contoh: agenda, e-learning, alumni).
 - Dapat diperluas dengan Redis cache, reverse proxy Nginx, atau object storage.
 - Siap dipisah ke microservices bila kebutuhan trafik meningkat.
+
+## 8. CI/CD ke cPanel
+
+Panduan lengkap CI/CD GitHub Actions ke cPanel tersedia di:
+- [DEPLOY_CPANEL.md](/Users/ahmadmunif/Documents/Codex/2026-04-27/buatkan-sebuah-website-sekolah-berbasis-fullstack/DEPLOY_CPANEL.md)
